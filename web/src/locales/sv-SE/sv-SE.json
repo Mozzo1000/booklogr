@@ -6,7 +6,7 @@
         "currently_reading": "Läser just nu",
         "to_be_read": "Att läsa",
         "all": "Alla",
-        "want_to_read": "Want to read",
+        "want_to_read": "Vill läsa",
         "did_not_finish": "Slutfördes inte",
         "read_again": "Läs igen",
         "list": "Läslista"
@@ -137,10 +137,10 @@
     "book": {
         "by_author": "av {{author}}",
         "unknown_author": "okänd författare",
-        "filter_by_author": "Filtering by {{author}}",
-        "clear_author_filter": "Clear author filter",
+        "filter_by_author": "Filtrering efter {{author}}",
+        "clear_author_filter": "Rensa författarfilter",
         "no_description_found": "Ingen beskrivning hittad",
-        "subtitle": "Subtitle",
+        "subtitle": "Texta",
         "description": "Beskrivning",
         "pages": "Sidor",
         "cover": "Omslag",
@@ -233,10 +233,10 @@
         "share_title": "{{name}}'s Bibliotek",
         "share_text": "Jag håller koll på hur mycket jag läser. Kolla in vad jag har läst!",
         "notes_feed": {
-            "empty_title": "No public notes or quotes",
-            "empty_description": "There are no public notes or quotes to display yet.",
-            "share_note": "Share note",
-            "copied": "Copied!"
+            "empty_title": "Inga offentliga anteckningar eller citat",
+            "empty_description": "Det finns inga offentliga anteckningar eller citat att visa ännu.",
+            "share_note": "Dela anteckning",
+            "copied": "Kopierade!"
         }
     },
     "actions": {
@@ -325,7 +325,7 @@
         "end": "Slutdatum"
     },
     "controls": {
-        "grid": "Grid view",
-        "list": "List view"
+        "grid": "Rutnätsvy",
+        "list": "Listvy"
     }
 }
