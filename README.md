@@ -5,7 +5,7 @@
     <img src="assets/logo.svg" height="120px" width="120px"/>
   </a>
 
-<h3 align="center">BookLogr</h3>
+<h3 align="center">BookLog</h3>
 
   <p align="center">
     A simple, self-hosted service to keep track of your personal library.
