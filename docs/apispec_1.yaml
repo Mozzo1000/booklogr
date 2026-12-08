@@ -7,8 +7,8 @@ components:
 info:
   contact:
     url: https://github.com/mozzo1000/booklogr
-  description: API for accessing BookLogr
-  title: BookLogr API
+  description: API for accessing BookLog
+  title: BookLog API
   version: 1.0.0
 openapi: 3.0.0
 paths:

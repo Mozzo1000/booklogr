@@ -105,9 +105,9 @@ function Login() {
             <div className="flex flex-col min-h-[calc(100vh-200px)] items-center justify-center ">                
                 <div className="flex flex-col items-center mb-6">
                     <div className="flex items-center mb-1">
-                        <img src="/icon.svg" className="mr-3 h-8 sm:h-10" alt="BookLogr Logo" />
+                        <img src="/icon.svg" className="mr-3 h-8 sm:h-10" alt="BookLog Logo" />
                         <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white">
-                            BookLogr
+                            BookLog
                         </h1>
                     </div>
                     <p className="text-gray-500 dark:text-gray-400 text-sm font-medium">

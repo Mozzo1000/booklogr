@@ -1,6 +1,6 @@
-# Translating BookLogr
+# Translating BookLog
 
-BookLogr supports localization to make the application accessible to everyone. We use Crowdin to manage our translations collaboratively, which is our preferred method for contributions. However, we also still support manual translation edits directly in the source repository.
+BookLog supports localization to make the application accessible to everyone. We use Crowdin to manage our translations collaboratively, which is our preferred method for contributions. However, we also still support manual translation edits directly in the source repository.
 
 ---
 
@@ -8,7 +8,7 @@ BookLogr supports localization to make the application accessible to everyone. W
 
 ### Using Crowdin
 The easiest way to contribute translations is through our Crowdin project. You don't need to touch any code or use Git.
-* Standard Translation: Visit the [BookLogr Crowdin Project](https://crowdin.com/project/booklogr), select your target language, and start translating strings directly.
+* Standard Translation: Visit the [BookLog Crowdin Project](https://crowdin.com/project/booklogr), select your target language, and start translating strings directly.
 * In-Context Translation (Live Preview): You can also translate strings directly inside the running application interface by visiting [https://translate-live.booklogr.app](https://translate-live.booklogr.app). This allows you to see exactly where and how your translations will appear in context.
 
 ### Manual Translation
@@ -52,7 +52,7 @@ To finish your translation contribution, the last thing you should do is commit 
 
 ## Adding a New Language
 
-This guide walks developers through the process of adding a new language to the BookLogr project.
+This guide walks developers through the process of adding a new language to the BookLog project.
 
 :::tip
 If you are a translator and a language you want to work on is missing, the best way to get it added is to open an [issue](https://github.com/Mozzo1000/booklogr) requesting the new language so we can enable it on Crowdin.

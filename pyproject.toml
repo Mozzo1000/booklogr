@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "booklogr-api"
 version = "1.12.0"
-description = "API for Booklogr"
+description = "API for Booklog"
 authors = ["Andreas Backström <mozzo242@gmail.com>"]
 license = "Apache-2.0"
 readme = "README.md"

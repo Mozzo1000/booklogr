@@ -1,6 +1,6 @@
 # Configure Google Sign-In
 
-BookLogr supports Google authentication for account sign-in. To enable it, you will need to set up credentials and apply them to your container environment.
+BookLog supports Google authentication for account sign-in. To enable it, you will need to set up credentials and apply them to your container environment.
 
 ## Steps to set up Google Sign-In
 ### 1. Create OAuth Credentials

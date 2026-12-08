@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Use Docker
 :::note
-There are multiple ways you can host BookLogr. This guide goes through the recommended way of installing it on your own hardware but depending on your needs certain steps can be altered as you deem necessary.
+There are multiple ways you can host BookLog. This guide goes through the recommended way of installing it on your own hardware but depending on your needs certain steps can be altered as you deem necessary.
 :::
 
 ## Prerequisites
@@ -38,7 +38,7 @@ curl --output .env "https://raw.githubusercontent.com/Mozzo1000/booklogr/refs/he
 Set the environment variables as needed inside the `docker-compose.yml` file or edit the `.env` file.
 See [Environment variables](/docs/Configuration/Environment-variables) for more information.
 The provided `docker-compose.yml` files have the minimum required environment variables set except for setting a random `AUTH_SECRET_KEY` string.
-A secret key is required for BookLogr to start in multi-user mode.
+A secret key is required for BookLog to start in multi-user mode.
 ```sh
 echo "AUTH_SECRET_KEY=$(openssl rand -hex 32)" >> .env
 ```
@@ -108,15 +108,15 @@ sudo ln -s /etc/nginx/sites-available/booklogr /etc/nginx/sites-enabled/
 ### 4. Restart Nginx service
 `sudo systemctl restart nginx`
 
-🎉 You should now be able to go to **YOUR_DOMAIN** and have a working BookLogr service running! 🎉
+🎉 You should now be able to go to **YOUR_DOMAIN** and have a working BookLog service running! 🎉
 
 :::tip
-It is recommended to use an SSL certificate for all web services, especially if you are hosting BookLogr for external use.
+It is recommended to use an SSL certificate for all web services, especially if you are hosting BookLog for external use.
 :::
 
 ## Use Traefik as reverse proxy
 :::warning
-This is a community provided setup for using Traefik with BookLogr. This is not officially supported.  
+This is a community provided setup for using Traefik with BookLog. This is not officially supported.  
 See [issue #23](https://github.com/Mozzo1000/booklogr/issues/23) for more information.
 :::
 ```yml

@@ -11,7 +11,7 @@ sidebar_position: 1
 ## Steps to set up the server
 
 ### Automatic setup (recommended)
-The easiest way to get BookLogr running is using the official setup script. This script checks your prerequisites, downloads the necessary files helps you configure your environment interactively.
+The easiest way to get BookLog running is using the official setup script. This script checks your prerequisites, downloads the necessary files helps you configure your environment interactively.
 
 #### 1. Create directory
 Create a directory and move to that directory.
@@ -29,7 +29,7 @@ curl -sL https://raw.githubusercontent.com/Mozzo1000/booklogr/main/setup.sh | ba
 ```
 The setup script will prompt you for selecting Single-user or Multi-user mode, you can read more about this at [Single-user mode](/docs/Configuration/Single-user-mode).
 
-After the setup has finished the containers will start up automatically and BookLogr should be available on http://localhost:5150
+After the setup has finished the containers will start up automatically and BookLog should be available on http://localhost:5150
 
 ---
 ### Manual setup
@@ -46,7 +46,7 @@ curl -o docker-compose.yml "https://raw.githubusercontent.com/Mozzo1000/booklogr
 ```
 
 #### 3. Configure .env
-A secret key is required for BookLogr to start in multi-user mode. Create a .env file and generate a random string:
+A secret key is required for BookLog to start in multi-user mode. Create a .env file and generate a random string:
 ```sh
 echo "AUTH_SECRET_KEY=$(openssl rand -hex 32)" > .env
 ```
@@ -65,4 +65,4 @@ See [Environment variables](/docs/Configuration/Environment-variables) for more 
 docker compose up -d
 ```
 
-🎉 BookLogr should now be available on http://localhost:5150
+🎉 BookLog should now be available on http://localhost:5150

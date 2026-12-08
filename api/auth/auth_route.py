@@ -511,7 +511,7 @@ def authorize_google():
 
 def _send_verification_email(name, recipient_email, code):
     msg = Message(
-        subject="Your BookLogr Verification Code",
+        subject="Your BookLog Verification Code",
         recipients=[recipient_email],
         html = render_template_string("""
             <html>
@@ -556,7 +556,7 @@ def _send_verification_email(name, recipient_email, code):
                 </head>
                 <body>
                     <div class="email-container">
-                        <div class="header">Welcome to BookLogr</div>
+                        <div class="header">Welcome to BookLog</div>
                         <div class="message">
                             <p>Hi {{name}},</p>
                             <p>To verify your account, please use the code below:</p>

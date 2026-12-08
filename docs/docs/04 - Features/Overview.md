@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Overview
 
-BookLogr is a self-hosted reading tracker that provides tools for managing your personal library, documenting your reading journey, and maintaining control over your data.
+BookLog is a self-hosted reading tracker that provides tools for managing your personal library, documenting your reading journey, and maintaining control over your data.
 
 ## Library Management
 
@@ -52,7 +52,7 @@ BookLogr is a self-hosted reading tracker that provides tools for managing your 
 
 ## Data Control and Updates
 
-*   Migrate your library from Goodreads or re-import existing BookLogr data via CSV.
+*   Migrate your library from Goodreads or re-import existing BookLog data via CSV.
 *   Download your complete library data in CSV, JSON, or HTML formats at any time.
 *   Stay informed when new versions are available on GitHub.
 

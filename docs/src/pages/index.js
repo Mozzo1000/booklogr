@@ -63,7 +63,7 @@ export default function Home() {
               Support the project
             </h2>
             <p style={{ fontSize: '1.2rem', marginBottom: '2rem', opacity: '0.9', maxWidth: '800px', margin: '0 auto 2rem' }}>
-              Support BookLogr by becoming a <Link to="https://github.com/sponsors/Mozzo1000" style={{textDecoration: 'underline', color: 'inherit'}}>sponsor</Link>, 
+              Support BookLog by becoming a <Link to="https://github.com/sponsors/Mozzo1000" style={{textDecoration: 'underline', color: 'inherit'}}>sponsor</Link>, 
               reporting bugs, or contributing on <Link to="https://github.com/mozzo1000/booklogr" style={{textDecoration: 'underline', color: 'inherit'}}>GitHub</Link>. 
               Read about our <Link to="/sponsor" style={{textDecoration: 'underline', color: 'inherit'}}>monthly costs.</Link>.
             </p>

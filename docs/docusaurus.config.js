@@ -9,7 +9,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'BookLogr',
+  title: 'BookLog',
   tagline: 'Self-hosted reading tracker',
   favicon: 'img/icon.svg',
 
@@ -103,9 +103,9 @@ const config = {
       // Replace with your project's social card
       image: 'img/social-card.png',
       navbar: {
-        title: 'BookLogr',
+        title: 'BookLog',
         logo: {
-          alt: 'BookLogr Logo',
+          alt: 'BookLog Logo',
           src: 'img/icon.svg',
         },
         items: [
@@ -177,7 +177,7 @@ const config = {
                 href: 'https://github.com/Mozzo1000/booklogr',
               },
               {
-                label: 'BookLogr Metadata Service',
+                label: 'BookLog Metadata Service',
                 href: 'https://metadata.booklogr.app',
               },
             ],

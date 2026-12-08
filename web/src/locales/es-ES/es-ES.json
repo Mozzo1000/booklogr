@@ -72,7 +72,7 @@
         "mastodon": {
             "share_events": "Compartir eventos",
             "enable_sharing": "Activar compartir eventos",
-            "enable_sharing_description": "Esto permitirá a BookLogr detectar eventos como, por ejemplo, cuando termines de leer un libro, y compartirlos en las redes sociales.",
+            "enable_sharing_description": "Esto permitirá a BookLog detectar eventos como, por ejemplo, cuando termines de leer un libro, y compartirlos en las redes sociales.",
             "instance": "Instancia de Mastodon",
             "access_token": "Token de acceso",
             "account": "Cuenta de Mastodon"
@@ -114,7 +114,7 @@
         "verify_button": "Verificar"
     },
     "demo": {
-        "title": "Esta es una demostración de BookLogr",
+        "title": "Esta es una demostración de BookLog",
         "description": "Algunas funciones están desactivadas.",
         "description_login": "Para iniciar sesión utiliza,",
         "email": "Correo electrónico: {{email}}",
@@ -314,7 +314,7 @@
         },
         "google_client_id_error": {
             "title": "Inicio de sesión con Google desactivado",
-            "description": "El ID de cliente de Google proporcionado no tiene el formato esperado. Si eres la persona que instaló BookLogr en este servidor, revisa la configuración y actualiza el ID para habilitar el inicio de sesión."
+            "description": "El ID de cliente de Google proporcionado no tiene el formato esperado. Si eres la persona que instaló BookLog en este servidor, revisa la configuración y actualiza el ID para habilitar el inicio de sesión."
         },
         "number_of_pages_information": "El número de páginas del libro que estás leyendo."
     },

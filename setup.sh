@@ -5,7 +5,7 @@ RED='\033[0;31m'
 GREEN='\033[0;32m'
 NC='\033[0m'
 
-echo "--- BookLogr Setup ---"
+echo "--- BookLog Setup ---"
 
 echo "Checking prerequisites..."
 
@@ -21,7 +21,7 @@ echo "Downloading configuration..."
 curl -sL -o docker-compose.yml "https://raw.githubusercontent.com/Mozzo1000/booklogr/main/docker-compose.yml"
 
 if [ ! -f .env ]; then
-    echo -e "\n${BLUE}How would you like to run Booklogr?${NC}"
+    echo -e "\n${BLUE}How would you like to run Booklog?${NC}"
     echo "1) Single User Mode (No login required - best for local usage)"
     echo "2) Multi-User Mode   (Standard login with email/password - best for shared servers)"
     
@@ -52,9 +52,9 @@ else
     echo -e "\n${BLUE}ℹ .env already exists. Skipping configuration.${NC}"
 fi
 
-echo "Starting Booklogr containers..."
+echo "Starting Booklog containers..."
 if docker compose up -d; then
-    echo -e "\n${GREEN}Success! Booklogr is running at http://localhost:5150${NC}"
+    echo -e "\n${GREEN}Success! Booklog is running at http://localhost:5150${NC}"
 else
     echo -e "\n${RED}Failed to start containers. Check 'docker compose logs' for details.${NC}"
     exit 1

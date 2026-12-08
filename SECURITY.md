@@ -1,7 +1,7 @@
-# Security Policy — BookLogr
+# Security Policy — BookLog
 
 ## Supported Versions
-BookLogr provides security updates **only for the latest released version**.
+BookLog provides security updates **only for the latest released version**.
 
 You can always find the most recent release here:
 https://github.com/Mozzo1000/booklogr/releases

@@ -17,7 +17,7 @@ If `BL_DEBUG` is not set to `true`, the `/debug` route will be inaccessible.
 :::
 
 ## Using Debug Mode
-1.  Start your BookLogr containers.
+1.  Start your BookLog containers.
 2.  Navigate to your web instance URL and append `/debug` to the path:
     ```
     http://{your-domain-or-ip-of-web}/debug

@@ -1,5 +1,5 @@
 # Environment variables
-BookLogr uses environment variables to customize and set important variables across the app and between services. The variables and how they work are described below.
+BookLog uses environment variables to customize and set important variables across the app and between services. The variables and how they work are described below.
 
 :::warning
 The environment variables need to be changed in order to deploy `booklogr` to production.
@@ -9,7 +9,7 @@ The environment variables need to be changed in order to deploy `booklogr` to pr
 | Variable   | Options   | Default   | Description   |
 |------------|-----------|-----------|---------------|
 |DATABASE_URL|[SQLAlchemy Database URL](https://docs.sqlalchemy.org/en/20/core/engines.html)|sqlite:///books.db |Used by the API server and points to where the database is hosted. Use either SQLite or PostgreSQL. For PostgreSQL use `postgresql://admin:password@booklogr-db/booklogr` and use the env variables `POSTGRES_USER`, `POSTGRES_PASSWORD` and `POSTGRES_DB` and set them accordingly. **Note**: for PostgreSQL, when using docker it is important that the host part uses the same name as the database container. |
-|AUTH_SECRET_KEY   |Text       |None |The secret key for authentication. This needs to be set to a random string in order for BookLogr to start.|
+|AUTH_SECRET_KEY   |Text       |None |The secret key for authentication. This needs to be set to a random string in order for BookLog to start.|
 |AUTH_ALLOW_REGISTRATION |True or False |True       |Allows non-authenticated users to sign up for an account. Set to `False` to not allow sign ups. |
 |AUTH_REQUIRE_VERIFICATION |True or False     |False       |When registration is allowed, also require the user to verify their email address. Set to `False` to not require verification. |
 |GOOGLE_CLIENT_ID |Text     |None |Change this to your own Google Client ID if you want to allow authentication with Google |
@@ -47,7 +47,7 @@ These are only used if building from source or in a development fashion. If you 
 :::
 | Variable             | Options   | Default   | Description   |
 |----------------------|-----------|-----------|---------------|
-|VITE_API_ENDPOINT     |URL           |http://localhost:5000/  |URL to the BookLogr API service.               |
+|VITE_API_ENDPOINT     |URL           |http://localhost:5000/  |URL to the BookLog API service.               |
 |VITE_GOOGLE_CLIENT_ID |Text           |XXX.apps.googleusercontent.com           |Change this to your own Google Client ID if you want to allow authentication with Google. Set this to the same as in the `.env` file in the root directory.               |
 |VITE_DEMO_MODE |true or false |false |Adds information to login screen and removes features such as Google Login, used for demo purposes. |
 |VITE_SINGLE_USER_MODE |true or false |false |Disables login and account management UI for private environments. [See Single-user Mode documentation.](/docs/Configuration/Single-user-mode) |

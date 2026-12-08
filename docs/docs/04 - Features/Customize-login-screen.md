@@ -1,6 +1,6 @@
 # Customize Login Screen
 
-Customize login screen allow you to tailor the sign-in experience for your BookLogr instance. This is especially useful if you rely exclusively on external authentication methods like OpenID Connect (OIDC) or Google Login.
+Customize login screen allow you to tailor the sign-in experience for your BookLog instance. This is especially useful if you rely exclusively on external authentication methods like OpenID Connect (OIDC) or Google Login.
 
 ## Configuration
 

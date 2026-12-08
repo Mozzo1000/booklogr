@@ -51,7 +51,7 @@ function FileImport() {
                     <div>
                         <Label className="mb-2 block" htmlFor="platform">{t("settings.data.import_books.platform")}</Label>
                         <Select id="platform" required value={platform} onChange={(e) => setPlatform(e.target.value)}>
-                            <option value="csv">BookLogr CSV</option>
+                            <option value="csv">BookLog CSV</option>
                             <option value="goodreads">Goodreads</option>
                         </Select>
                     </div>

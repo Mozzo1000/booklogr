@@ -35,8 +35,8 @@ class Config:
     SWAGGER = {
         "openapi": "3.0.0",
         "info": {
-            "title": "BookLogr API",
-            "description": "API for accessing BookLogr",
+            "title": "BookLog API",
+            "description": "API for accessing BookLog",
             "contact": {
                 "url": "https://github.com/mozzo1000/booklogr",
             },
@@ -58,7 +58,7 @@ class Config:
         if SECRET_KEY == "this-really-needs-to-be-changed":
                 alert("USE OF DEPRECATED KEY DETECTED!\nCHANGE THE ENV VAR AUTH_SECRET_KEY TO A RANDOM, UNIQUE STRING")
         elif not SECRET_KEY:
-            alert("NO SECRET KEY SET!\nYOU WILL HAVE TO SET THE ENV VAR AUTH_SECRET_KEY TO A RANDOM STRING BEFORE BOOKLOGR WILL START.")
+            alert("NO SECRET KEY SET!\nYOU WILL HAVE TO SET THE ENV VAR AUTH_SECRET_KEY TO A RANDOM STRING BEFORE BOOKLOG WILL START.")
 
     @staticmethod
     def can_send_email():

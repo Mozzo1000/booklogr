@@ -1,6 +1,6 @@
 # Release Guide
 
-This document outlines the step-by-step process for preparing, testing, and publishing a new release of BookLogr.
+This document outlines the step-by-step process for preparing, testing, and publishing a new release of BookLog.
 
 ---
 

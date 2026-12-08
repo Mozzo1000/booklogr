@@ -43,7 +43,7 @@ export default function SidebarNav() {
         <>
         <Sidebar collapsed={sidebarState} theme={customTheme} className="hidden md:block">
           <SidebarLogo as={Link} href="/" img="/icon.svg" className="mr-3 h-6 sm:h-8" alt="Logo">
-            <span className="self-center whitespace-nowrap text-xl dark:text-white font-[800]">BookLogr</span>
+            <span className="self-center whitespace-nowrap text-xl dark:text-white font-[800]">BookLog</span>
           </SidebarLogo>
             <SidebarItems>
                   <SidebarItemGroup>

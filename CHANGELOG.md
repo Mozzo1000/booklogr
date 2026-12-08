@@ -20,7 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed an issue where the task type was not validated when creating a task, allowing unintended task types to be submitted.
 - Fixed an issue where the task retry endpoint did not correctly verify the task ID or ownership, potentially affecting the wrong task.
 - Fixed an issue where search results could be shared across different users due to a missing user identity component in the cache key.
-- Resolved an issue where searching by ISBN with hyphens returned no results when using the BookLogr metadata provider.
+- Resolved an issue where searching by ISBN with hyphens returned no results when using the BookLog metadata provider.
 - Resolved an issue where the search endpoint returned a 500 error instead of an empty result when the external data provider returned no books.
 - Fixed an issue where books could not be correctly sorted by the date they were added.
 - Fixed an issue where the sort-by-status label was displayed as an escaped string in the sort dropdown when using the French language.
@@ -46,7 +46,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Search results are now cached client-side to avoid redundant requests when repeating the same query.
 - Book details are now cached client-side, avoiding a redundant request when revisiting a book page.
 - The library page is now cached client-side per tab/sort/order/page, avoiding redundant requests when switching between tabs.
-- Ratings are now included when importing books from BookLogr CSV and Goodreads formats.
+- Ratings are now included when importing books from BookLog CSV and Goodreads formats.
 - The Add to Reading List button is now disabled until the book title has finished loading.
 - The Edit Book modal has been redesigned to match the Add Book modal and now supports editing description and reading status in addition to title, author, and total pages.
 - Removed the trailing zero from book rating displays for better card layout spacing.
@@ -98,7 +98,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - New environment variables to customize the login screen, including the ability to hide the registration button or the manual login form.
 - You can now track your full reading history for each book, including the ability to record multiple start and finish dates.
 - A new "Read again" option has been added to book pages, allowing you to easily start a new reading session for books you've already completed.
-- Custom data provider support, you can now configure where BookLogr fetches book information. In addition to OpenLibrary, the app now supports https://metadata.booklogr.app as a metadata source.
+- Custom data provider support, you can now configure where BookLog fetches book information. In addition to OpenLibrary, the app now supports https://metadata.booklogr.app as a metadata source.
 - You can now upload a profile picture, which will be displayed on your profile and settings pages.
 - Added support for the Hindi language.
 
@@ -239,7 +239,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The search bar now displays a close button on smaller screens.
 - The web interface now includes the ability to edit the total number of pages through the newly added 'Edit Book' option.
 - A loading spinner is now shown while waiting for the export file to finish processing.
-- Books can now be imported from BookLogrs own CSV format or Goodreads.
+- Books can now be imported from BookLog's own CSV format or Goodreads.
 - Reading progress can now be entered as a percentage in addition to page number.
 - Added pagination support when retrieving books from the api.
 - Web interface now includes pagination controls on the library page for easier navigation.

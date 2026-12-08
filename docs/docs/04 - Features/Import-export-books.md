@@ -12,23 +12,23 @@ You can back up your library or move your data to other platforms by exporting i
 
 ## Importing Books
 
-You can populate your BookLogr library in bulk by importing existing data.
+You can populate your BookLog library in bulk by importing existing data.
 
 1.  Navigate to **Settings** and select the **Data** tab.
 2.  In the **Import books** section, choose the appropriate platform from the dropdown menu:
-    * **BookLogr CSV**: For re-importing data previously exported from BookLogr.
+    * **BookLog CSV**: For re-importing data previously exported from BookLog.
     * **Goodreads CSV**: For migrating your library from Goodreads.
 3.  Click **Browse** to select the file from your computer.
 4.  Optionally, check **Add duplicate books** if you wish to import entries that may already exist in your library.
 5.  Click **Upload** to process the file and add the books to your collection.
 
-![A screenshot of the BookLogr settings interface, showing the "Data" tab. The "Request data" section includes a format dropdown (CSV, HTML, JSON) and a "Request data" button. Below it is the "Import books" section with a platform dropdown, a browse button for file selection, an "Add duplicate books" checkbox, and an "Upload" button.](/img/export-import-settings.png)
+![A screenshot of the BookLog settings interface, showing the "Data" tab. The "Request data" section includes a format dropdown (CSV, HTML, JSON) and a "Request data" button. Below it is the "Import books" section with a platform dropdown, a browse button for file selection, an "Add duplicate books" checkbox, and an "Upload" button.](/img/export-import-settings.png)
 
 ---
 
-## BookLogr CSV Format
+## BookLog CSV Format
 
-If you are creating a file manually or building a third-party tool to interact with BookLogr, your CSV must adhere to the following structure. All columns must be present, even if they are empty.
+If you are creating a file manually or building a third-party tool to interact with BookLog, your CSV must adhere to the following structure. All columns must be present, even if they are empty.
 
 ### CSV Specification
 

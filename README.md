@@ -22,7 +22,7 @@
 </div>
 
 ## 👉About the project
-BookLogr is a web app designed to help you manage your personal book library with ease. This self-hosted service ensures that you have complete control over your data, providing a secure and private way to keep track of all the books you own, read, or wish to read.
+BookLog is a web app designed to help you manage your personal book library with ease. This self-hosted service ensures that you have complete control over your data, providing a secure and private way to keep track of all the books you own, read, or wish to read.
 Optionally you can also display your library proudly to the public, sharing it with your friends and family.
 
 <img src="assets/library.png" />
@@ -45,7 +45,7 @@ Optionally you can also display your library proudly to the public, sharing it w
 * Supports SQLite (default) or PostgreSQL as databases.
 
 ## 🖥 Install
-BookLogr is made to be self-hosted and run on your own hardware.
+BookLog is made to be self-hosted and run on your own hardware.
 
 Check out the [Getting Started guide](https://booklogr.app/docs/Getting%20started) for step-by-step instructions.
 
@@ -66,7 +66,7 @@ We use Crowdin to manage our localization efforts. This is our preferred way to 
 
 
 > [!TIP]
-> **Enjoying BookLogr?**  Help keep the project running and cover our monthly hosting costs. [Sponsor on GitHub ❤️](https://github.com/sponsors/Mozzo1000)
+> **Enjoying BookLog?**  Help keep the project running and cover our monthly hosting costs. [Sponsor on GitHub ❤️](https://github.com/sponsors/Mozzo1000)
 > You can also [read more about our monthly costs](https://booklogr.app/sponsor) on our website.
 
 

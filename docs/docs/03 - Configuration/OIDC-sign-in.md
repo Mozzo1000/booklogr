@@ -1,6 +1,6 @@
 # OIDC Authentication
 
-BookLogr supports OpenID Connect (OIDC) authentication for account sign-in. To enable it, you will need to set up credentials and apply them to your container environment.
+BookLog supports OpenID Connect (OIDC) authentication for account sign-in. To enable it, you will need to set up credentials and apply them to your container environment.
 
 ## Prerequisites
 
@@ -93,7 +93,7 @@ Ensure the `APP_URL` in your Pocket ID environment variables matches the domain 
 
    ### Authelia Setup
    :::warning
-   This is a community provided setup for using Authelia with BookLogr. This is not officially supported.  
+   This is a community provided setup for using Authelia with BookLog. This is not officially supported.  
    See [issue #110](https://github.com/Mozzo1000/booklogr/issues/110) for more information.
    :::
 
@@ -107,7 +107,7 @@ Ensure the `APP_URL` in your Pocket ID environment variables matches the domain 
       - 'https://books.domain.com'
    clients:
       - client_id: 'booklogr'
-         client_name: 'Booklogr'
+         client_name: 'Booklog'
          client_secret: '$pbkdf2-sha512$i=600000$...your_encrypted_hash_here...'
          public: false
          authorization_policy: 'one_factor'

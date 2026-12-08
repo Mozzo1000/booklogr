@@ -1,5 +1,5 @@
 # How to update
-Updating BookLogr is straightforward. Since the application is distributed as Docker images, you simply need to pull the latest versions and restart your containers.
+Updating BookLog is straightforward. Since the application is distributed as Docker images, you simply need to pull the latest versions and restart your containers.
 
 ## Before You Update
 :::caution Warning
