@@ -140,7 +140,7 @@
         "filter_by_author": "Filtrering efter {{author}}",
         "clear_author_filter": "Rensa författarfilter",
         "no_description_found": "Ingen beskrivning hittad",
-        "subtitle": "Texta",
+        "subtitle": "Undertitel",
         "description": "Beskrivning",
         "pages": "Sidor",
         "cover": "Omslag",
@@ -236,7 +236,7 @@
             "empty_title": "Inga offentliga anteckningar eller citat",
             "empty_description": "Det finns inga offentliga anteckningar eller citat att visa ännu.",
             "share_note": "Dela anteckning",
-            "copied": "Kopierade!"
+            "copied": "Kopierat!"
         }
     },
     "actions": {
